@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KPXN9398W1');
+    /* gtag.js loads on first interaction or 4s after load, so it never competes with first paint; queued events still send */
+    (function(){
+      var done = false;
+      function load(){
+        if (done) return; done = true;
+        var s = document.createElement('script'); s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KPXN9398W1';
+        document.head.appendChild(s);
+      }
+      ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function(e){ addEventListener(e, load, {once: true, passive: true}); });
+      addEventListener('load', function(){ setTimeout(load, 4000); });
+    })();
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Twins for Flight Training Centres: Costs &amp; Uses</title>
+  <meta name="description" content="A digital twin of your sim centre lets you plan bays, test layouts and win customers before anything is built. What it is, what it costs and when it pays." />
+  <meta name="author" content="Talha A." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="theme-color" content="#efefea" />
+  <link rel="canonical" href="https://qoreonlabs.com/blog/digital-twin-flight-training-centre" />
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://qoreonlabs.com/blog/digital-twin-flight-training-centre" />
+  <meta property="og:title" content="Digital Twins for Flight Training Centres: What They Are, What They Cost, and When They&#x27;re Worth It" />
+  <meta property="og:description" content="A digital twin of your sim centre lets you plan bays, test layouts and win customers before anything is built. What it is, what it costs and when it pays." />
+  <meta property="og:image" content="https://qoreonlabs.com/assets/img/blog/digital-twin-flight-training-centre.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt" content="Illustrated cutaway of a flight training centre with a full flight simulator and its motion clearance envelope." />
+  <meta property="og:site_name" content="Qoreon Labs" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="article:published_time" content="2026-12-10" />
+  <meta property="article:modified_time" content="2026-12-10" />
+  <meta property="article:section" content="Aviation" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@QoreonLab" />
+  <meta name="twitter:title" content="Digital Twins for Flight Training Centres: What They Are, What They Cost, and When They&#x27;re Worth It" />
+  <meta name="twitter:description" content="A digital twin of your sim centre lets you plan bays, test layouts and win customers before anything is built. What it is, what it costs and when it pays." />
+  <meta name="twitter:image" content="https://qoreonlabs.com/assets/img/blog/digital-twin-flight-training-centre.jpg" />
+  <meta name="twitter:image:alt" content="Illustrated cutaway of a flight training centre with a full flight simulator and its motion clearance envelope." />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://qoreonlabs.com/#organization",
+      "name": "Qoreon Labs",
+      "legalName": "Qoreon Labs Ltd",
+      "url": "https://qoreonlabs.com/",
+      "logo": "https://qoreonlabs.com/assets/img/apple-touch-icon.png",
+      "description": "Qoreon Labs is a UK AI development company building custom AI systems, web apps, dashboards and websites. Fixed quotes, weekly previews and full code ownership.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Companies House company number",
+        "value": "17531153"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "71-75 Shelton Street, Covent Garden",
+        "addressLocality": "London",
+        "postalCode": "WC2H 9JQ",
+        "addressCountry": "GB"
+      },
+      "email": "support@qoreonlabs.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+44-7883-302109",
+        "contactType": "sales",
+        "email": "support@qoreonlabs.com",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/qoreon-labs-ltd/",
+        "https://x.com/QoreonLab",
+        "https://www.facebook.com/QOREONLABS",
+        "https://www.fiverr.com/talha_19"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Design and development services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website design and redesign"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business dashboard development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Internal tools and web apps"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customer portal development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "iOS app and MVP development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI and workflow automation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://qoreonlabs.com/blog/digital-twin-flight-training-centre#author",
+      "name": "Talha A.",
+      "url": "https://qoreonlabs.com/blog/digital-twin-flight-training-centre#author",
+      "worksFor": {
+        "@id": "https://qoreonlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://qoreonlabs.com/blog/digital-twin-flight-training-centre#article",
+      "url": "https://qoreonlabs.com/blog/digital-twin-flight-training-centre",
+      "mainEntityOfPage": "https://qoreonlabs.com/blog/digital-twin-flight-training-centre",
+      "headline": "Digital Twins for Flight Training Centres: What They Are, What They Cost, and When They're Worth It",
+      "description": "A digital twin of your sim centre lets you plan bays, test layouts and win customers before anything is built. What it is, what it costs and when it pays.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://qoreonlabs.com/assets/img/blog/digital-twin-flight-training-centre.jpg",
+        "width": 1600,
+        "height": 900,
+        "caption": "Illustrated cutaway of a flight training centre with a full flight simulator and its motion clearance envelope."
+      },
+      "author": {
+        "@id": "https://qoreonlabs.com/blog/digital-twin-flight-training-centre#author"
+      },
+      "publisher": {
+        "@id": "https://qoreonlabs.com/#organization"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "articleSection": "Aviation",
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://qoreonlabs.com/blog/digital-twin-flight-training-centre#faqs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a digital twin of a flight training centre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a dimensionally accurate 3D model of a training facility, including its simulator bays, devices and services. Teams use it to plan installations, test layouts, show the facility to customers and, in advanced versions, monitor bay status and schedules with live data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a digital twin of a flight simulator centre cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For early planning, allow about US$8,000 to US$20,000 for a measured model, US$20,000 to US$60,000 for an interactive planning twin, or US$60,000 and up for a connected twin. These are illustrative estimates for a single site. Site scanning, if needed, is a separate cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to build?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For planning, allow three to six weeks for a measured 3D model, two to four months for an interactive planning twin and four to eight months for a connected twin. Confirm the schedule after reviewing the site data, scope and integrations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need a laser scan, or can you work from our drawings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Accurate, up-to-date CAD drawings are enough for most planning twins. A laser scan is worth adding when drawings are missing, outdated, or when the building has been modified since they were made."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a digital twin replace the simulator manufacturer's facility requirements or our architect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The manufacturer's technical facility requirements and your architect's and engineers' sign-off still govern the build. The twin is where you check your real building against those requirements and spot problems early, before they reach construction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a digital twin different from a 360° virtual tour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 360° tour shows what a space looks like today from fixed points. A digital twin is a measurable 3D model: you can move devices, check clearances, test layouts that do not exist yet and, at higher levels, see live operational data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a digital twin connect to our scheduling and maintenance systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in a connected (level 3) twin. Bay status, bookings and maintenance states are shown on the 3D model, which requires access to those systems, usually through their APIs or data exports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the digital twin be hosted privately?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A twin can run on your own servers or private cloud instead of a public platform, which suits military, government and other centres whose facility layouts are sensitive."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://qoreonlabs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://qoreonlabs.com/blogs"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Digital twins for flight training centres",
+          "item": "https://qoreonlabs.com/blog/digital-twin-flight-training-centre"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/studio.css" />
+  <link rel="stylesheet" href="/assets/css/private-ai-article.css" />
+</head>
+<body class="no-js private-ai-article">
+<a class="skip" href="#top">Skip to content</a>
+<script>document.body.classList.remove('no-js')</script>
+<header class="hdr" id="header">
+  <div class="hdr-in">
+    <a class="logo" href="/" aria-label="Qoreon Labs home"><img src="/assets/img/qoreon-logo.svg" alt="Qoreon Labs" width="134" height="40" /><span class="sr-only">Qoreon Labs home</span></a>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/about-us">About</a>
+      <div class="dd" id="dd-services">
+        <button class="dd-t" type="button" aria-expanded="false" aria-controls="mega">Services
+          <svg width="11" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+        <div class="mega" id="mega">
+          <div class="mg">
+            <div class="mg-l">Websites &amp; core</div>
+            <a href="/services#web-development"><b>Web Development <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>New sites and redesigns</span></a>
+            <a href="/services#app-development"><b>App Development <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>iOS and cross-platform apps</span></a>
+            <a href="/services#software-development"><b>Software Development <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Back ends, APIs, integrations</span></a>
+            <a href="/custom-software-development"><b>Custom Software <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Built around how you work</span></a>
+          </div>
+          <div class="mg">
+            <div class="mg-l">Business systems</div>
+            <a href="/business-dashboard-development"><b>Business Dashboards <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Your numbers on one screen</span></a>
+            <a href="/internal-tools-development"><b>Internal Tools <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Replace the spreadsheets</span></a>
+            <a href="/business-web-app-development"><b>Business Web Apps <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Booking, ordering, ops</span></a>
+            <a href="/customer-portal-development"><b>Customer Portals <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Self-serve for your clients</span></a>
+          </div>
+          <div class="mg">
+            <div class="mg-l">Products &amp; automation</div>
+            <a href="/ai-automation"><b>AI Automation <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Leads, replies, follow-ups</span></a>
+            <a href="/workflow-automation"><b>Workflow Automation <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Connect the tools you use</span></a>
+            <a href="/ai-development"><b>AI Development <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Chat, search, AI features</span></a>
+            <a href="/mvp-development"><b>MVP Development <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>From idea to first users</span></a>
+            <a href="/saas-development"><b>SaaS Development <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Subscriptions, accounts, billing</span></a>
+          </div>
+          <a class="mg-promo" href="/#audit">
+            <div class="score">46<small>/100</small></div>
+            <b>Free site audit</b>
+            <p>See what's costing you enquiries, in plain English.</p>
+            <span class="go">Get yours <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div>
+      <a href="/#work">Work</a>
+      <a href="/#process">Process</a>
+      <a href="/#contact">Contact</a>
+      <a class="btn btn-ink btn-sm m-cta" href="/#audit" style="display:none">Free site audit <span class="arr"><svg width="11" height="11" viewBox="0 0 12 12"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </nav>
+
+    <div class="hdr-cta">
+      <a class="q" href="/quoteform">Get a quote</a>
+      <a class="btn btn-ink btn-sm" href="/#audit">Free site audit <span class="arr"><svg width="11" height="11" viewBox="0 0 12 12"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="top">
+<section class="hero hero-s art-h" aria-labelledby="article-title">
+  <div class="wrap">
+    <div class="kicker rv"><a class="idx" href="/blogs">Blog</a>Aviation</div>
+    <h1 class="display rv d1" id="article-title">Digital Twins for Flight Training Centres: What They Are, What They Cost, and When They’re <span class="hl">Worth It</span></h1>
+    <p class="pai-intro rv d2">Plan simulator bays, test facility layouts and show customers what you can offer. Compare three levels of digital twin, with indicative costs and timelines.</p>
+    <div class="art-meta rv d2"><span class="mark" aria-hidden="true"><i></i></span><b><a href="#author">Talha A.</a></b><span class="sep"></span><span>Published <time datetime="2026-12-10">10 December 2026</time></span><span class="sep"></span><span>12 min read</span><span class="sep"></span><span>Last updated <time datetime="2026-12-10">10 December 2026</time></span></div>
+  </div>
+</section>
+<figure class="art-fig rv">
+  <picture><source type="image/webp" srcset="/assets/img/blog/digital-twin-flight-training-centre-800.webp 800w, /assets/img/blog/digital-twin-flight-training-centre-1600.webp 1600w" sizes="(max-width:1008px) 100vw, 960px" /><img src="/assets/img/blog/digital-twin-flight-training-centre.jpg" alt="Illustrated cutaway of a flight training centre with a full flight simulator and its motion clearance envelope." width="1600" height="900" fetchpriority="high" decoding="async" /></picture>
+  <figcaption class="pai-caption">Concept illustration of a simulator’s motion clearance envelope.</figcaption>
+</figure>
+<article class="sec art-body" aria-labelledby="article-title" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="prose">
+<h2 id="why-centres-build-digital-twins">Why sim centres are building digital twins</h2>
+<p>A full flight simulator (FFS) is one of the most expensive pieces of equipment a training organisation will ever buy, and the building around it is unforgiving. Get the ceiling height, floor loading, power or cooling wrong and the cost of fixing it lands after the concrete is poured.</p>
+<p>The pressure to add capacity is expected to continue. <a href="https://www.boeing.com/commercial/market/pilot-technician-outlook">Boeing’s 2026 Pilot and Technician Outlook</a> projects demand for about 674,000 new commercial pilots through 2045. Training centres planning new bays or sites can use that forecast as context when evaluating capacity.</p>
+<p>A digital twin lets you plan, test and show that capacity before anything is built or moved. This guide explains what a digital twin of a training centre is, what it is used for, what it can cost and how to tell whether your centre needs one. See how it fits into our <a href="/aviation">aviation training software</a>.</p>
+<aside class="pai-callout" aria-labelledby="quick-answer">
+  <h2 id="quick-answer">Quick answer</h2>
+  <p>A digital twin of a flight training centre is a 3D model of the building, its simulator bays and equipment. A measured model lets teams plan bays, review layouts and show the facility to customers. Advanced versions can connect to schedules and building systems. A twin can be worth the investment when a layout mistake would be costly or when prospective customers need to evaluate capacity remotely.</p>
+</aside>
+<nav class="pai-toc" aria-labelledby="contents-title">
+  <h2 id="contents-title">In this guide</h2>
+  <ol>
+    <li><a href="#what-is-a-digital-twin">What is a digital twin of a flight training centre?</a></li>
+    <li><a href="#use-cases">What training centres use a digital twin for</a></li>
+    <li><a href="#three-levels">The three levels of a training centre digital twin</a></li>
+    <li><a href="#costs">What a digital twin of a sim centre costs</a></li>
+    <li><a href="#when-it-is-worth-it">When a digital twin is worth it (and when it is not)</a></li>
+    <li><a href="#how-it-is-built">How a training centre digital twin gets built</a></li>
+    <li><a href="#buyer-checklist">8 questions to ask before you commission a digital twin</a></li>
+    <li><a href="#faqs">Frequently asked questions</a></li>
+  </ol>
+</nav>
+<h2 id="what-is-a-digital-twin">What is a digital twin of a flight training centre?</h2>
+<p>A digital twin of a flight training centre is a 3D representation of the facility. A planning twin is built from verified dimensions of the building shell, simulator bays and equipment, along with information about power, cooling and access routes.</p>
+<p>The term &quot;digital twin&quot; is used loosely, so it helps to compare it with the tools a centre already has:</p>
+<div class="tw pai-table" tabindex="0" role="region" aria-label="Facility planning tools compared">
+  <table>
+    <caption>Facility planning tools compared</caption>
+    <thead><tr><th scope="col">Tool</th><th scope="col">What it shows</th><th scope="col">What it cannot do</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">CAD floor plans</th><td>Accurate 2D layouts and sections</td><td>Assess 3D clearances directly from the drawing alone</td></tr>
+      <tr><th scope="row">BIM model</th><td>The building&#x27;s structure and services, for architects and contractors</td><td>Show device motion envelopes or live operational status unless that information has been added</td></tr>
+      <tr><th scope="row">360° photo tour</th><td>What the centre looks like today</td><td>Measure accurately, test a new layout or show anything not yet built</td></tr>
+      <tr><th scope="row">Digital twin</th><td>The real facility in 3D, to scale, including simulators and their clearances; can be changed, tested and (at higher levels) connected to live data</td><td>Replace the architect’s, engineers’ or simulator manufacturer’s sign-off</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>For planning, the key features are accuracy and interactivity. A facilities manager can check the model against a new device’s documented dimensions and move uncertain clearances into a review with the engineering team.</p>
+<p>At Qoreon Labs we have built a digital twin of a flight simulator centre and its bays. The rest of this guide draws on that work.</p>
+<h2 id="use-cases">What training centres use a digital twin for</h2>
+<p>Sim centres can use digital twins for six jobs: planning installations, testing layouts, coordinating building services, selling simulator time, onboarding staff and preparing for audits, and running day-to-day operations. The first three help identify potential rework. The others support sales, training and operational planning.</p>
+<h3>The stakes: what an FFS demands from a building</h3>
+<p>A full flight simulator moves, is heavy, produces heat and depends on building services that can be expensive to add later.</p>
+<ul>
+  <li>Height. The four full flight simulators at CAE’s Savannah training center require at least 30 feet (about 9.1 m) of clear height, according to <a href="https://www.choateco.com/project/cae-savannah-flight-training-center/">Choate Construction’s case study</a> of the facility, which opened in 2024.</li>
+  <li>Motion envelope. Archived US aviation training facility guidance illustrates why high bays need room for equipment movement and overhead installation. Use the manufacturer’s current motion and clearance drawings for the specific device.</li>
+  <li>Services. The Savannah facility used a raised-floor server room, an uninterruptible power supply (UPS), four computer room air-conditioning units and chillers. See <a href="https://www.choateco.com/project/cae-savannah-flight-training-center/">Choate Construction’s case study</a>.</li>
+  <li>The device itself. <a href="https://www.frasca.com/how-much-does-a-frasca-simulator-cost/">Frasca’s published pricing guide</a> (2021) gives a typical range of US$5 million to US$15 million for its highly customised Level B to D full flight simulators.</li>
+</ul>
+<p>The simulator manufacturer’s technical facility requirements (TFR) set the design inputs for the device. Use the twin to review the proposed building against them with the project team.</p>
+<h3>Six use cases</h3>
+<div class="tw pai-table" tabindex="0" role="region" aria-label="Six digital twin use cases for simulator centres">
+  <table>
+    <caption>Six digital twin use cases for simulator centres</caption>
+    <thead><tr><th scope="col">Use case</th><th scope="col">What you do in the twin</th><th scope="col">What it prevents or earns</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Planning an FFS installation or a new bay</th><td>Place the device at true size, show its motion envelope, check clearances to beams, lights, sprinklers and walls, and trace the delivery route from the loading door to the bay</td><td>Clashes found after the device arrives, delayed installation, rework to the structure</td></tr>
+      <tr><th scope="row">Testing layouts and expansion</th><td>Try two, three or four-bay layouts, positions for the next device, briefing rooms and instructor stations, and how crews move through the building</td><td>A layout that blocks the next expansion, or a high bay that is too low for the next device</td></tr>
+      <tr><th scope="row">Coordinating building services</th><td>Overlay power, cooling, computer rooms and cable or hydraulic trenches against each bay</td><td>Discovering missing capacity or a blocked trench route mid-project</td></tr>
+      <tr><th scope="row">Selling simulator time</th><td>Give airlines and operators a walkthrough of the bays, devices and facilities before they visit, and use it in proposals and at trade shows</td><td>Help buyers assess the facility before deciding whether to visit</td></tr>
+      <tr><th scope="row">Onboarding, audits and safety</th><td>Walk new instructors, technicians and visiting auditors through the facility, emergency routes and device access points</td><td>Slower onboarding, and preparation time for regulator and customer audits</td></tr>
+      <tr><th scope="row">Running operations (connected twin)</th><td>See each bay&#x27;s status, schedule and maintenance state on the 3D model, linked to the booking and building systems</td><td>Identify unused slots and check maintenance windows without reconciling several spreadsheets</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>For an installation or expansion, start with the planning checks. You can build sales and operations views on the same model as the scope grows.</p>
+<h2 id="three-levels">The three levels of a training centre digital twin</h2>
+<p>Training centre digital twins come in three levels: a measured 3D model, an interactive planning twin, and a connected operational twin. Each level builds on the one before, so you can start small and add capability without starting again.</p>
+<div class="tw pai-table" tabindex="0" role="region" aria-label="Three levels of simulator centre digital twin">
+  <table>
+    <caption>Three levels of simulator centre digital twin</caption>
+    <thead><tr><th scope="col">Level</th><th scope="col">What it includes</th><th scope="col">Main uses</th><th scope="col">Data it needs</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1. Measured 3D model</th><td>The building, bays and devices modelled to scale from drawings or a site scan; viewable in a browser</td><td>Showing the facility to customers, internal planning discussions, onboarding</td><td>Floor plans and sections, or a laser scan; device dimensions</td></tr>
+      <tr><th scope="row">2. Interactive planning twin</th><td>Everything in level 1, plus movable devices, motion envelopes, clearance checks, measurement tools and saved layout options</td><td>New bays, FFS installations, expansion planning, coordinating with architects and the simulator maker</td><td>Level 1 data plus the simulator maker&#x27;s technical facility requirements and building services drawings</td></tr>
+      <tr><th scope="row">3. Connected operational twin</th><td>Everything in level 2, plus live data on the model: bay status, schedules, maintenance and building systems</td><td>Utilisation, maintenance planning, multi-site management</td><td>Access to the booking or scheduling system, maintenance logs and, where available, building management data</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Level 2 is a practical starting point for an installation or expansion. Level 3 makes sense when a centre needs to coordinate several devices or sites. If you also want an assistant to query internal documents, see our guide to <a href="/blog/private-ai-for-small-business-on-premise-guide">private AI models</a> for deployment options.</p>
+<h2 id="costs">What a digital twin of a sim centre costs</h2>
+<p>A useful digital twin can cost a small fraction of a full flight simulator. For context, <a href="https://www.frasca.com/how-much-does-a-frasca-simulator-cost/">Frasca’s published pricing guide</a> gives a range of US$5 million to US$15 million for its highly customised Level B to D devices.</p>
+<p>The figures below are illustrative planning estimates for a single-site centre. The quote and delivery schedule depend on the project scope, available drawings and integrations.</p>
+<div class="tw pai-table" tabindex="0" role="region" aria-label="Illustrative single-site budgets and timelines">
+  <table>
+    <caption>Illustrative single-site budgets and timelines</caption>
+    <thead><tr><th scope="col">Level</th><th scope="col">Indicative budget (USD)</th><th scope="col">Typical timeline</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1. Measured 3D model</th><td>$8,000 to $20,000</td><td>3 to 6 weeks</td></tr>
+      <tr><th scope="row">2. Interactive planning twin</th><td>$20,000 to $60,000</td><td>2 to 4 months</td></tr>
+      <tr><th scope="row">3. Connected operational twin</th><td>$60,000 and up, mainly driven by integrations</td><td>4 to 8 months</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>If you have no accurate drawings, allow for a site scan. <a href="https://framesixty.com/3d-scanning-services/">Frame Sixty’s 2026 scanning guide</a> reports an indicative US range of US$0.20 to US$0.70 per square foot (about US$2.15 to US$7.55 per m²) for terrestrial laser scanning. Applied to a 46,000 sq ft facility (about 4,270 m²), that is roughly US$9,000 to US$32,000 before modelling. Request a local survey quote for your site.</p>
+<h3>What moves the price</h3>
+<ul>
+  <li>Size and number of devices: more bays and more device types mean more modelling.</li>
+  <li>Starting data: clean CAD drawings and manufacturer device data are cheaper to work from than a fresh scan.</li>
+  <li>Accuracy: agree a tolerance for your use case. Tighter tolerances may require a survey and additional verification.</li>
+  <li>Where it runs: a browser-based twin anyone can open is the most practical; VR headsets and large-screen setups add cost.</li>
+  <li>Integrations: connecting scheduling, maintenance or building systems is usually the biggest cost in a level 3 twin.</li>
+  <li>Upkeep: budget a small annual amount to update the model as bays and devices change.</li>
+</ul>
+<h2 id="when-it-is-worth-it">When a digital twin is worth it (and when it is not)</h2>
+<p>A digital twin can pay off when a planning mistake or a missed sale would be expensive. The <a href="https://doi.org/10.6028/NIST.AMS.100-61">2024 NIST report on digital twin economics</a> recommends comparing costs and benefits for the intended use. For a simulator hall, consider the cost of rework or delays alongside modelling and maintenance.</p>
+<p>It is usually worth it if you are:</p>
+<ul>
+  <li>Building a new training centre or adding a simulator bay</li>
+  <li>Buying, replacing or relocating a full flight simulator. In Saudi Arabia, relocation is a qualification type on the <a href="https://gaca.gov.sa/-/media/Files/PDF/LawsAndRegulation/Aviation-Safety-and-Environmental-Sustainability/Forms/03--FFS-Qualifications-test.pdf?as=0&amp;hash=D8CD34435F2785E021BBF4E6DCA44FF0#page=1">General Authority of Civil Aviation (GACA) checklist</a>. Check the rules that apply to your device and location.</li>
+  <li>Selling simulator time to external airlines and operators, especially across borders</li>
+  <li>Running several devices or sites and planning capacity across them</li>
+  <li>Preparing for frequent customer and regulator audits</li>
+</ul>
+<p>It is probably not worth it if:</p>
+<ul>
+  <li>You run one or two devices and have no building changes planned</li>
+  <li>You only need marketing visuals, in which case a 360° photo tour is cheaper</li>
+  <li>You cannot get accurate dimensions and have no budget to capture them, because an inaccurate twin is worse than none</li>
+</ul>
+<h2 id="how-it-is-built">How a training centre digital twin gets built</h2>
+<p>A level 2 twin is built in eight steps, and the first is deciding which decision the twin has to support. A twin built to plan a new FFS bay needs different detail from one built to sell simulator time.</p>
+<ol>
+  <li>Define the decision. A new bay, an expansion, a relocation, a sales tool, or all of these. This sets the level of detail and the budget.</li>
+  <li>Gather the data. Floor plans, sections, building services drawings, the simulator manufacturer&#x27;s technical facility requirements, device dimensions and photos. Where drawings are missing or out of date, schedule a site scan.</li>
+  <li>Model the building to scale. Walls, columns, beams, ceiling heights, doors and loading routes, checked against site measurements.</li>
+  <li>Add the devices. Each simulator at true size, with its motion envelope, access stairs or bridge, instructor station and service connections.</li>
+  <li>Build the viewer. A browser-based 3D interface with walkthrough, measurement, clearance checks and saved layout options, so anyone on the team can open it.</li>
+  <li>Review with the people who sign off. Walk the facilities manager, the architect and the simulator manufacturer&#x27;s installation team through it, then correct and refine.</li>
+  <li>Connect live data (level 3 only). Link the scheduling, maintenance and building systems. Centres with sensitive data can host the twin on private infrastructure rather than a public cloud.</li>
+  <li>Hand over and maintain. Train the team, document how to update the model, and update it whenever a bay or device changes.</li>
+</ol>
+<h2 id="where-twins-are-heading">Where training centre twins are heading</h2>
+<p>Models of devices can also support training research. Lufthansa Aviation Training’s Digital Cabin Emergency Evacuation Trainer (D-CEET) was reported as a €2.4 million research project using an Airbus A320neo cabin twin for virtual reality evacuation practice. The facility model and the training scenarios serve different purposes. <a href="https://aerospaceglobalnews.com/news/lufthansa-vr-digital-twin-cabin-crew-training/">Aerospace Global News, 2025</a>.</p>
+<h2 id="buyer-checklist">8 questions to ask before you commission a digital twin</h2>
+<ol>
+  <li>Have you modelled simulator facilities, motion envelopes or similar high-bay technical spaces before?</li>
+  <li>What accuracy will the model have, and how will you check it against the real building?</li>
+  <li>What data do you need from us, and what do you need from the simulator manufacturer?</li>
+  <li>Can everyone on our team open it in a browser, without special software or a gaming PC?</li>
+  <li>Who owns the model and the source files when the project ends?</li>
+  <li>Where will it be hosted, and can it run on our own infrastructure if our layout data is sensitive?</li>
+  <li>How do we update it when we add or move a device?</li>
+  <li>For a connected twin, what access do you need to our scheduling, maintenance and building systems?</li>
+</ol>
+<h2 id="how-we-help">How Qoreon Labs can help</h2>
+<p>Qoreon Labs builds <a href="/custom-software-development">industry-specific tools</a> for technical workflows, starting with <a href="/aviation">aviation training software</a>. We have built a digital twin of a flight simulator centre and can help training organisations plan, expand or show their facilities.</p>
+<p>What we deliver:</p>
+<ul>
+  <li>Measured 3D models of your centre, from your drawings or a site scan</li>
+  <li>Interactive planning twins with true-size devices, motion envelopes, clearance checks and layout options</li>
+  <li>Connected twins linked to your scheduling, maintenance and building systems</li>
+  <li>Browser-based access for your whole team, with private hosting available for sensitive facilities</li>
+  <li>Handover and support so the twin stays accurate as your centre changes</li>
+</ul>
+<p>We build each twin to your facility and your decisions, and you own the result.</p>
+<aside class="pai-callout pai-cta" aria-labelledby="consultation-title">
+  <h3 id="consultation-title">Planning a new simulator bay?</h3>
+  <p>Tell us about your facility, the devices you plan to install and the decisions you need to make.</p>
+  <a class="btn btn-ink" href="/aviation#demo">Book a 20-minute aviation demo</a>
+</aside>
+
+<section class="pai-faqs" aria-labelledby="faqs">
+<h2 id="faqs">Frequently asked questions</h2>
+<details><summary>What is a digital twin of a flight training centre?</summary><p>It is a dimensionally accurate 3D model of a training facility, including its simulator bays, devices and services. Teams use it to plan installations, test layouts, show the facility to customers and, in advanced versions, monitor bay status and schedules with live data.</p></details>
+<details><summary>How much does a digital twin of a flight simulator centre cost?</summary><p>For early planning, allow about US$8,000 to US$20,000 for a measured model, US$20,000 to US$60,000 for an interactive planning twin, or US$60,000 and up for a connected twin. These are illustrative estimates for a single site. Site scanning, if needed, is a separate cost.</p></details>
+<details><summary>How long does it take to build?</summary><p>For planning, allow three to six weeks for a measured 3D model, two to four months for an interactive planning twin and four to eight months for a connected twin. Confirm the schedule after reviewing the site data, scope and integrations.</p></details>
+<details><summary>Do we need a laser scan, or can you work from our drawings?</summary><p>Accurate, up-to-date CAD drawings are enough for most planning twins. A laser scan is worth adding when drawings are missing, outdated, or when the building has been modified since they were made.</p></details>
+<details><summary>Does a digital twin replace the simulator manufacturer&#x27;s facility requirements or our architect?</summary><p>No. The manufacturer&#x27;s technical facility requirements and your architect&#x27;s and engineers&#x27; sign-off still govern the build. The twin is where you check your real building against those requirements and spot problems early, before they reach construction.</p></details>
+<details><summary>How is a digital twin different from a 360° virtual tour?</summary><p>A 360° tour shows what a space looks like today from fixed points. A digital twin is a measurable 3D model: you can move devices, check clearances, test layouts that do not exist yet and, at higher levels, see live operational data.</p></details>
+<details><summary>Can a digital twin connect to our scheduling and maintenance systems?</summary><p>Yes, in a connected (level 3) twin. Bay status, bookings and maintenance states are shown on the 3D model, which requires access to those systems, usually through their APIs or data exports.</p></details>
+<details><summary>Can the digital twin be hosted privately?</summary><p>Yes. A twin can run on your own servers or private cloud instead of a public platform, which suits military, government and other centres whose facility layouts are sensitive.</p></details>
+</section>
+
+<section class="pai-sources" aria-labelledby="sources-title">
+<h2 id="sources-title">Sources</h2>
+<ol>
+  <li><a href="https://www.boeing.com/commercial/market/pilot-technician-outlook">Boeing’s 2026 Pilot and Technician Outlook</a></li>
+  <li><a href="https://www.choateco.com/project/cae-savannah-flight-training-center/">Choate Construction’s case study</a></li>
+  <li><a href="https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFC/INACTIVE/ufc_4_171_01n_2004.pdf#page=135">archived US aviation training facility guidance</a></li>
+  <li><a href="https://www.frasca.com/how-much-does-a-frasca-simulator-cost/">Frasca’s published pricing guide</a></li>
+  <li><a href="https://framesixty.com/3d-scanning-services/">Frame Sixty’s 2026 scanning guide</a></li>
+  <li><a href="https://doi.org/10.6028/NIST.AMS.100-61">2024 NIST report on digital twin economics</a></li>
+  <li><a href="https://gaca.gov.sa/-/media/Files/PDF/LawsAndRegulation/Aviation-Safety-and-Environmental-Sustainability/Forms/03--FFS-Qualifications-test.pdf?as=0&amp;hash=D8CD34435F2785E021BBF4E6DCA44FF0#page=1">General Authority of Civil Aviation (GACA) checklist</a></li>
+  <li><a href="https://aerospaceglobalnews.com/news/lufthansa-vr-digital-twin-cabin-crew-training/">Aerospace Global News, 2025</a></li>
+</ol>
+</section>
+
+<aside class="pai-author" id="author" aria-label="Article author">
+  <strong>Written by Talha A. · Qoreon Labs</strong>
+  <p>Talha writes about simulator centre digital twins and aviation training software at Qoreon Labs. <a href="https://www.linkedin.com/company/qoreon-labs-ltd/">Qoreon Labs on LinkedIn</a></p>
+</aside>
+    </div>
+    <div class="art-tags chips" aria-label="Topics"><span class="chip">Aviation</span><span class="chip">Digital twins</span><span class="chip">Facility planning</span></div>
+  </div>
+</article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cta">
+      <h2 class="display">Let's build something <span class="hl">useful.</span></h2>
+      <div class="ctas" style="margin-top:0">
+        <a class="btn btn-lime" href="/#contact">Start a project <span class="arr"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a class="btn" style="background:#17181a;color:#fff;box-shadow:0 0 0 1px #2a2b2e inset" href="/#audit">Free site audit</a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="/" aria-label="Qoreon Labs home"><img src="/assets/img/qoreon-logo-light.svg" alt="Qoreon Labs" width="175" height="52" loading="lazy" /><span class="sr-only">Qoreon Labs home</span></a>
+        <p class="about">A UK product studio building websites, dashboards, web apps, iOS apps and AI automations for growing businesses.</p>
+        <div class="foot-soc">
+          <a href="https://www.linkedin.com/company/qoreon-labs-ltd/" target="_blank" rel="noopener noreferrer" aria-label="Qoreon Labs on LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v11H4zM6 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h3.8v1.6c.6-1 1.9-1.9 3.8-1.9 3.6 0 4.4 2.3 4.4 5.4V20h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V20H10z" fill="currentColor"/></svg><span class="sr-only">Qoreon Labs on LinkedIn</span></a>
+          <a href="https://x.com/QoreonLab" target="_blank" rel="noopener noreferrer" aria-label="Qoreon Labs on X"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" fill="currentColor"/></svg><span class="sr-only">Qoreon Labs on X</span></a>
+          <a href="https://www.facebook.com/QOREONLABS" target="_blank" rel="noopener noreferrer" aria-label="Qoreon Labs on Facebook"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V6.6c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.2v2.3H8v3.3h2.5V22H14V11.8h2.8l.4-3.3z" fill="currentColor"/></svg><span class="sr-only">Qoreon Labs on Facebook</span></a>
+          <a href="https://www.fiverr.com/talha_19" target="_blank" rel="noopener noreferrer" aria-label="Qoreon Labs on Fiverr"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19V9.6C9 7.6 10 6.5 12 6.5h1.3M6.5 11.2H12M16 11.2V19" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="7.4" r="1.6" fill="currentColor"/></svg><span class="sr-only">Qoreon Labs on Fiverr</span></a>
+        </div>
+      </div>
+      <div>
+        <h3>Studio</h3>
+        <ul><li><a href="/about-us">About</a></li><li><a href="/#work">Work</a></li><li><a href="/polymonit-wallet-tracker">PolyMonit</a></li><li><a href="/blogs">Blog</a></li><li><a href="/quoteform">Get a quote</a></li><li><a href="/#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul><li><a href="/services#web-development">Web development</a></li><li><a href="/business-dashboard-development">Dashboards</a></li><li><a href="/internal-tools-development">Internal tools</a></li><li><a href="/business-web-app-development">Business web apps</a></li><li><a href="/customer-portal-development">Customer portals</a></li><li><a href="/custom-software-development">Custom software</a></li></ul>
+      </div>
+      <div>
+        <h3>Products &amp; AI</h3>
+        <ul><li><a href="/mvp-development">MVP development</a></li><li><a href="/saas-development">SaaS development</a></li><li><a href="/ai-development">AI development</a></li><li><a href="/ai-automation">AI automation</a></li><li><a href="/workflow-automation">Workflow automation</a></li><li><a href="/#security">AI security (RedShield)</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="year">2026</span> Qoreon Labs Ltd</span>
+      <nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/cookies">Cookies</a></nav>
+      <p class="foot-legal">Qoreon Labs Ltd is a company registered in England and Wales, company number 17531153. Registered office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ.</p>
+    </div>
+  </div>
+  <div class="foot-word" aria-hidden="true" data-word="Qoreon Labs"></div>
+</footer>
+
+<script src="/assets/js/studio.js"></script>
+</body>
+</html>

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flight Simulator Centre Software &amp; Digital Twins | Qoreon Labs</title>
+  <meta name="description" content="Flight simulator centre software for utilisation, scheduling, training records and 3D digital twins, built for flight schools and training organisations." />
+  <meta name="theme-color" content="#efefea" />
+  <link rel="canonical" href="https://www.qoreonlabs.com/aviation" />
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.qoreonlabs.com/aviation" />
+  <meta property="og:title" content="Flight Simulator Centre Software &amp; Digital Twins | Qoreon Labs" />
+  <meta property="og:description" content="Flight simulator centre software for utilisation, scheduling, training records and 3D digital twins, built for flight schools and training organisations." />
+  <meta property="og:image" content="https://qoreonlabs.com/assets/img/aviation-share.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Qoreon Labs flight simulator centre software, with an illustrative 3D facility schematic" />
+  <meta property="og:site_name" content="Qoreon Labs" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@QoreonLab" />
+  <meta name="twitter:title" content="Flight Simulator Centre Software &amp; Digital Twins | Qoreon Labs" />
+  <meta name="twitter:description" content="Flight simulator centre software for utilisation, scheduling, training records and 3D digital twins, built for flight schools and training organisations." />
+  <meta name="twitter:image" content="https://qoreonlabs.com/assets/img/aviation-share.png" />
+  <meta name="twitter:image:alt" content="Qoreon Labs flight simulator centre software, with an illustrative 3D facility schematic" />
+
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/studio.css" />
+  <link rel="stylesheet" href="/assets/css/aviation.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://qoreonlabs.com/#organization",
+      "name": "Qoreon Labs",
+      "legalName": "Qoreon Labs Ltd",
+      "url": "https://qoreonlabs.com/",
+      "logo": "https://qoreonlabs.com/assets/img/apple-touch-icon.png",
+      "description": "Qoreon Labs is a UK AI development company building custom AI systems, web apps, dashboards and websites. Fixed quotes, weekly previews and full code ownership.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Companies House company number",
+        "value": "17531153"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "71-75 Shelton Street, Covent Garden",
+        "addressLocality": "London",
+        "postalCode": "WC2H 9JQ",
+        "addressCountry": "GB"
+      },
+      "email": "support@qoreonlabs.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+44-7883-302109",
+        "contactType": "sales",
+        "email": "support@qoreonlabs.com",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/qoreon-labs-ltd/",
+        "https://x.com/QoreonLab",
+        "https://www.facebook.com/QOREONLABS",
+        "https://www.fiverr.com/talha_19"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Design and development services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website design and redesign"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business dashboard development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Internal tools and web apps"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customer portal development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "iOS app and MVP development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI and workflow automation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.qoreonlabs.com/aviation#service",
+      "name": "Aviation training software",
+      "serviceType": "Custom aviation training software development",
+      "url": "https://www.qoreonlabs.com/aviation",
+      "description": "Flight simulator centre software for utilisation, scheduling, training records and 3D digital twins, built for flight schools and training organisations.",
+      "image": [
+        "https://qoreonlabs.com/assets/img/aviation-hangar-cutaway.webp",
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://qoreonlabs.com/assets/img/full-flight-simulator-model-cutaway.webp",
+          "name": "Inside the full flight simulator",
+          "caption": "A section view from our digital twin showing the flight deck, instructor station and projection system above the motion base."
+        }
+      ],
+      "provider": {
+        "@id": "https://qoreonlabs.com/#organization"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Flight simulator centres and aviation training organisations"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.qoreonlabs.com/aviation#faq",
+      "url": "https://www.qoreonlabs.com/aviation",
+      "inLanguage": "en-GB",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a digital twin of a flight simulator centre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a digital representation of the facility. Our starting point is an interactive 3D model of the spaces a visitor needs to understand, such as reception, briefing rooms and simulator bays. We can add device information or connect selected operational data where that is useful and within the project scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it work with our existing scheduling or LMS software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where your systems provide suitable access. We review supported APIs or file exports, how updates should flow and which system should own each record. If a live connection is unavailable, a scheduled import or an agreed export may be practical. We check these options during discovery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you support FFS, FTD and FNPT devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can model a full flight simulator (FFS), flight training device (FTD) or flight and navigation procedures trainer, including FNPT II, in scheduling and reporting. We record device categories, availability and permitted training uses as specified by your team. Any connection to the device itself depends on the interfaces available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle training records for regulatory audits (EASA, FAA, CASA)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree the evidence, sign-off process, retention rules and export formats with your compliance team. We can configure records to include session details, device identifiers and change history. EASA CS-FSTD, FAA 14 CFR Part 60 and CASA Part 60 concern device qualification, as does the guidance in ICAO Doc 9625. We build software that supports your compliance workflows. Your organisation remains responsible for its training approvals, device qualifications and regulatory submissions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is our data secure, and where is it hosted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree the hosting region and security controls with you before handling live data. The project scope can cover user roles, encryption, backups, retention and recovery. Tell us about data residency or supplier review requirements during discovery so we can confirm a hosting design that fits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a typical project take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We aim to put a focused prototype in your hands within weeks. We estimate the build after reviewing the agreed workflow, data, integrations and acceptance checks. A standalone facility tour and a booking system that has to synchronise with several tools have different delivery schedules."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer white-label or OEM versions for simulator manufacturers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can scope a white-label or original equipment manufacturer (OEM) version for a simulator manufacturer. We agree branding, deployment, data ownership and who supports each installation. If the software needs to exchange data with a device or customer system, we review the available interfaces before quoting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is pricing structured?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We provide a fixed-scope quote with the deliverables, acceptance criteria and project assumptions. We identify any recurring hosting or support costs in the quote. If you request work beyond the agreed scope, we confirm the change and its price before proceeding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a small pilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A pilot can cover one device, one site or one workflow, such as tracking booked and delivered hours or capturing instructor sign-offs. We agree who will test it, what data they will need and what outcome would justify extending it to other teams or devices."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://qoreonlabs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Aviation solutions",
+          "item": "https://www.qoreonlabs.com/aviation"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script src="/assets/js/studio.js" defer></script>
+</head>
+<body class="aviation">
+<a class="skip" href="#main-content">Skip to content</a>
+
+<header class="hdr" id="header">
+  <div class="hdr-in">
+    <a class="logo" href="/" aria-label="Qoreon Labs home"><img src="/assets/img/qoreon-logo.svg" alt="Qoreon Labs" width="134" height="40" /><span class="sr-only">Qoreon Labs home</span></a>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/about-us">About</a>
+      <div class="dd" id="dd-services">
+        <button class="dd-t" type="button" aria-expanded="false" aria-controls="mega">Services
+          <svg width="11" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+        <div class="mega" id="mega">
+          <div class="mg">
+            <div class="mg-l">Websites &amp; core</div>
+            <a href="/services#web-development"><b>Web Development <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>New sites and redesigns</span></a>
+            <a href="/services#app-development"><b>App Development <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>iOS and cross-platform apps</span></a>
+            <a href="/services#software-development"><b>Software Development <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Back ends, APIs, integrations</span></a>
+            <a href="/custom-software-development"><b>Custom Software <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Built around how you work</span></a>
+          </div>
+          <div class="mg">
+            <div class="mg-l">Business systems</div>
+            <a href="/business-dashboard-development"><b>Business Dashboards <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Your numbers on one screen</span></a>
+            <a href="/internal-tools-development"><b>Internal Tools <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Replace the spreadsheets</span></a>
+            <a href="/business-web-app-development"><b>Business Web Apps <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Booking, ordering, ops</span></a>
+            <a href="/customer-portal-development"><b>Customer Portals <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Self-serve for your clients</span></a>
+          </div>
+          <div class="mg">
+            <div class="mg-l">Products &amp; automation</div>
+            <a href="/#custom-ai"><b>Conversational &amp; Voice AI <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Speaking, tutoring, assistants</span></a>
+            <a href="/ai-automation"><b>AI Automation <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Leads, replies, follow-ups</span></a>
+            <a href="/workflow-automation"><b>Workflow Automation <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Connect the tools you use</span></a>
+            <a href="/ai-development"><b>AI Development <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Chat, search, AI features</span></a>
+            <a href="/mvp-development"><b>MVP Development <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>From idea to first users</span></a>
+            <a href="/saas-development"><b>SaaS Development <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></b><span>Subscriptions, accounts, billing</span></a>
+          </div>
+          <a class="mg-promo" href="/#audit">
+            <div class="score">46<small>/100</small></div>
+            <b>Free site audit</b>
+            <p>See what's costing you enquiries, in plain English.</p>
+            <span class="go">Get yours <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div>
+      <a href="/#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#demo">Contact</a>
+      <a class="btn btn-ink btn-sm m-cta" href="/quoteform" style="display:none">Get a quote <span class="arr"><svg width="11" height="11" viewBox="0 0 12 12"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </nav>
+
+    <div class="hdr-cta">
+      <a class="q" href="/#audit">Free site audit</a>
+      <a class="btn btn-ink btn-sm" href="/quoteform">Get a quote <span class="arr"><svg width="11" height="11" viewBox="0 0 12 12"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1">
+  <section class="hero" aria-labelledby="aviation-title">
+    <div class="wrap hero-top">
+      <div>
+        <nav class="kicker" aria-label="Breadcrumb">
+          <a class="idx" href="/">Home</a>
+          <span aria-current="page">Aviation solutions</span>
+        </nav>
+        <h1 class="display" id="aviation-title">Software for <span class="hl in">flight simulator</span> centres and aviation training organisations</h1>
+        <p class="lede">We build digital twins, simulator utilisation dashboards, scheduling tools and training records software around how your centre runs.</p>
+        <div class="ctas">
+          <a class="btn btn-ink" href="#demo">Book a 20-minute demo</a>
+          <a class="btn btn-ghost" href="#digital-twin-preview">See the digital twin</a>
+        </div>
+      </div>
+      <figure class="stage aviation-preview" id="digital-twin-preview">
+        <img src="/assets/img/aviation-hangar-cutaway.webp" width="1406" height="880" fetchpriority="high" alt="Cutaway of a simulator hangar with two full flight simulators, raised access bridges, an overhead gantry crane and a lime motion clearance envelope" />
+        <figcaption><strong>Simulator centre digital twin</strong><span>Concept illustration</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="problems-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="display" id="problems-title">Where training operations lose time</h2>
+        <p>A training manager needs to know which device is free, who can instruct and whether a session was signed off. When those answers live in different places, routine changes take time to check.</p>
+      </div>
+      <div class="prob-grid">
+        <article class="prob">
+          <h3>Simulator hours go unused or get double-booked</h3>
+          <p>A device can look free on the calendar while an instructor, student or maintenance booking makes the slot unusable. Late cancellations also leave gaps that are easy to miss when availability is tracked in several tools.</p>
+        </article>
+        <article class="prob">
+          <h3>Training records take too long to retrieve</h3>
+          <p>The schedule shows that a session took place. The instructor’s sign-off may still be on paper or in email. That split makes it harder to spot missing records and takes time to reconcile when an audit request arrives.</p>
+        </article>
+        <article class="prob">
+          <h3>The facility is difficult to show remotely</h3>
+          <p>Photographs show individual rooms. Students, airline clients and regulators may also need to understand how the centre is laid out, where briefings happen and which simulator bays they will visit before they arrive.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec aviation-band" aria-labelledby="solutions-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="display" id="solutions-title">Software for simulator centre management</h2>
+        <p>Our flight simulator software can cover one workflow or connect several. We start with the decisions your team makes each day, then design the screens, records and integrations that support them.</p>
+      </div>
+      <div class="aviation-solutions">
+        <section class="aviation-solution" id="digital-twin" aria-labelledby="digital-twin-title">
+          <div>
+            <h3 id="digital-twin-title">Simulator centre digital twin</h3>
+            <p>We build an interactive 3D facility walkthrough from the plans, photographs or models you can share. A visitor can move between reception, briefing rooms and simulator bays to understand how the spaces connect. Your team can use the same walkthrough on a sales call, during student onboarding or for a virtual tour.</p>
+            <p><a class="tlink" href="/blog/digital-twin-flight-training-centre">Read the guide to digital twins for flight training centres</a></p>
+          </div>
+          <ul>
+              <li>Show visitors around a browser-based model of the centre.</li>
+              <li>Add points of interest for simulator bays, briefing rooms and arrival routes.</li>
+              <li>Explain each device and the training it supports using facility-approved information.</li>
+              <li>Agree which areas to include in public tours and which to reserve for private use.</li>
+          </ul>
+          <figure class="aviation-study">
+            <img src="/assets/img/full-flight-simulator-model-cutaway.webp"
+              srcset="/assets/img/full-flight-simulator-model-cutaway-768.webp 768w, /assets/img/full-flight-simulator-model-cutaway.webp 1536w"
+              sizes="(max-width: 680px) calc(100vw - 76px), (max-width: 1060px) 88vw, 960px"
+              width="1536" height="960" loading="lazy" decoding="async"
+              alt="Cutaway of a full flight simulator exposing the cockpit, instructor screens, curved projection display, equipment racks and motion actuators" />
+            <figcaption>
+              <strong>Inside the full flight simulator</strong>
+              <span>A section view from our digital twin showing the flight deck, instructor station and projection system above the motion base.</span>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="aviation-solution" id="utilisation" aria-labelledby="utilisation-title">
+          <div>
+            <h3 id="utilisation-title">Simulator utilisation and analytics</h3>
+            <p>We build dashboards that show how each flight simulation training device (FSTD) is used. We agree what counts as available, booked and delivered time with your team. This gives managers a consistent basis for comparing devices and helps explain why a busy booking calendar can still leave sellable hours unused.</p>
+          </div>
+          <ul>
+              <li>Compare utilisation rates per device, location and reporting period.</li>
+              <li>See idle time, cancelled slots and maintenance blocks as separate measures.</li>
+              <li>Identify peak demand by day, time and training programme.</li>
+              <li>Track revenue per simulator hour where booking or finance data is available.</li>
+          </ul>
+        </section>
+        <section class="aviation-solution" id="scheduling" aria-labelledby="scheduling-title">
+          <div>
+            <h3 id="scheduling-title">Simulator and instructor scheduling</h3>
+            <p>We bring sim scheduling, instructor scheduling, student bookings and maintenance windows into a shared planning view. A simulator booking system can use the constraints your staff already check, such as device availability, session duration and instructor eligibility. When a plan changes, schedulers can see which bookings and people it affects.</p>
+          </div>
+          <ul>
+              <li>Plan device slots, instructors, students and briefing rooms in one view.</li>
+              <li>Flag overlapping bookings and conflicts with maintenance windows.</li>
+              <li>Record provisional holds, confirmed sessions and cancellations separately.</li>
+              <li>Set booking rules for turnaround time, recurring sessions and eligible resources.</li>
+          </ul>
+        </section>
+        <section class="aviation-solution" id="training-records" aria-labelledby="training-records-title">
+          <div>
+            <h3 id="training-records-title">Training records and compliance tracking</h3>
+            <p>We build training records management tools around the evidence your team needs to retain. A session record can link the trainee, instructor, device, syllabus item, outcome and sign-off. Managers can see which entries still need attention and prepare an export for the period, course or person under review.</p>
+          </div>
+          <ul>
+              <li>Capture session logs and instructor sign-offs using agreed fields.</li>
+              <li>Use recurrent training tracking to see due dates and overdue items.</li>
+              <li>Review missing evidence and record authorised corrections.</li>
+              <li>Prepare audit-ready exports in formats agreed with your compliance team.</li>
+          </ul>
+        </section>
+        <section class="aviation-solution" id="training-assistants" aria-labelledby="training-assistants-title">
+          <div>
+            <h3 id="training-assistants-title">AI training assistants</h3>
+            <p>We can build optional practice tools using scenarios and learning materials your instructors review. An aviation English training assistant can give trainees more opportunities for speaking practice between sessions. A briefing or procedure quiz can help them prepare for a lesson and show instructors where further explanation would help.</p>
+          </div>
+          <ul>
+              <li>Practise speaking with prompts tailored to the course and level.</li>
+              <li>Build quizzes around briefing topics and approved learning materials.</li>
+              <li>Give instructors control of source content and review practice feedback.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="display" id="process-title">How we work</h2>
+        <p>We agree a fixed scope and quote before building. During development, you see a working preview each week and can review it with the people who will use it.</p>
+      </div>
+      <ol class="proc" role="list">
+        <li class="pstep">
+          <div class="top"><b>Step 01</b></div>
+          <h3>Discover your workflows</h3>
+          <p>We review your current tools and follow a real task from start to finish with the people who do it. We identify the information they need, who owns it and which exceptions the software should handle.</p>
+        </li>
+        <li class="pstep">
+          <div class="top"><b>Step 02</b></div>
+          <h3>Prototype in weeks</h3>
+          <p>We build a working preview around the agreed workflow. Your team tests familiar scenarios, such as a late instructor change or a missing sign-off, before we expand the build.</p>
+        </li>
+        <li class="pstep">
+          <div class="top"><b>Step 03</b></div>
+          <h3>Build and integrate</h3>
+          <p>We connect the agreed systems, define how records are shared and test the workflow with your team. Where migration is in scope, we review a sample of historical records before moving the full dataset.</p>
+        </li>
+        <li class="pstep">
+          <div class="top"><b>Step 04</b></div>
+          <h3>Support and improve</h3>
+          <p>We agree the support arrangements and handover before launch. Once the team is using the software, we can review feedback, resolve issues and scope further improvements.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec aviation-band" aria-labelledby="audiences-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="display" id="audiences-title">Who we build for</h2>
+        <p>We work with teams that coordinate devices, instructors, trainees and training evidence. An approved training organisation (ATO) might start with sign-offs and recurrent due dates. A simulator operator might need to see which hours it can sell across several devices. For a flight school, we can focus the flight school management software on the booking and record workflows staff use most often.</p>
+      </div>
+      <ul class="aviation-audiences" role="list">
+        <li>Approved Training Organisations (ATOs)</li>
+        <li>Type rating training centres</li>
+        <li>Flight schools</li>
+        <li>Simulator operators</li>
+        <li>Airline training departments</li>
+        <li>MRO and technical training providers</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="case-study-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="display" id="case-study-title">Case study</h2>
+      </div>
+      <div class="stage aviation-proof">
+        <h3>Built with a simulator training centre in Australia</h3>
+        <p>Case study placeholder. Publication is pending permission.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec aviation-band" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-wrap">
+      <div class="faq-side">
+        <h2 class="display" id="faq-title">Questions about aviation training software</h2>
+      </div>
+      <div class="faq-list">
+        <details name="aviation-faq" open>
+          <summary>What is a digital twin of a flight simulator centre?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">It is a digital representation of the facility. Our starting point is an interactive 3D model of the spaces a visitor needs to understand, such as reception, briefing rooms and simulator bays. We can add device information or connect selected operational data where that is useful and within the project scope.</p>
+        </details>
+        <details name="aviation-faq">
+          <summary>Can it work with our existing scheduling or LMS software?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">Yes, where your systems provide suitable access. We review supported APIs or file exports, how updates should flow and which system should own each record. If a live connection is unavailable, a scheduled import or an agreed export may be practical. We check these options during discovery.</p>
+        </details>
+        <details name="aviation-faq">
+          <summary>Do you support FFS, FTD and FNPT devices?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">We can model a full flight simulator (FFS), flight training device (FTD) or flight and navigation procedures trainer, including FNPT II, in scheduling and reporting. We record device categories, availability and permitted training uses as specified by your team. Any connection to the device itself depends on the interfaces available.</p>
+        </details>
+        <details name="aviation-faq">
+          <summary>How do you handle training records for regulatory audits (EASA, FAA, CASA)?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">We agree the evidence, sign-off process, retention rules and export formats with your compliance team. We can configure records to include session details, device identifiers and change history. EASA CS-FSTD, FAA 14 CFR Part 60 and CASA Part 60 concern device qualification, as does the guidance in ICAO Doc 9625. We build software that supports your compliance workflows. Your organisation remains responsible for its training approvals, device qualifications and regulatory submissions.</p>
+        </details>
+        <details name="aviation-faq">
+          <summary>Is our data secure, and where is it hosted?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">We agree the hosting region and security controls with you before handling live data. The project scope can cover user roles, encryption, backups, retention and recovery. Tell us about data residency or supplier review requirements during discovery so we can confirm a hosting design that fits.</p>
+        </details>
+        <details name="aviation-faq">
+          <summary>How long does a typical project take?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">We aim to put a focused prototype in your hands within weeks. We estimate the build after reviewing the agreed workflow, data, integrations and acceptance checks. A standalone facility tour and a booking system that has to synchronise with several tools have different delivery schedules.</p>
+        </details>
+        <details name="aviation-faq">
+          <summary>Do you offer white-label or OEM versions for simulator manufacturers?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">We can scope a white-label or original equipment manufacturer (OEM) version for a simulator manufacturer. We agree branding, deployment, data ownership and who supports each installation. If the software needs to exchange data with a device or customer system, we review the available interfaces before quoting.</p>
+        </details>
+        <details name="aviation-faq">
+          <summary>How is pricing structured?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">We provide a fixed-scope quote with the deliverables, acceptance criteria and project assumptions. We identify any recurring hosting or support costs in the quote. If you request work beyond the agreed scope, we confirm the change and its price before proceeding.</p>
+        </details>
+        <details name="aviation-faq">
+          <summary>Can we start with a small pilot?<span class="pm" aria-hidden="true"></span></summary>
+          <p class="ans">Yes. A pilot can cover one device, one site or one workflow, such as tracking booked and delivered hours or capturing instructor sign-offs. We agree who will test it, what data they will need and what outcome would justify extending it to other teams or devices.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="demo" aria-labelledby="demo-title">
+    <div class="wrap contact">
+      <div class="c-left stage">
+        <h2 class="display" id="demo-title">See it on your own facility. Book a 20-minute demo.</h2>
+        <p>Tell us how your centre runs and which workflow you want to improve. In the demo, we can walk through a relevant example and discuss what a first project could cover.</p>
+        <div class="c-items">
+          <a class="c-item" href="mailto:support@qoreonlabs.com">
+            <div><small>Email</small><b>support@qoreonlabs.com</b></div>
+          </a>
+        </div>
+      </div>
+      <div class="c-form">
+        <h3 id="demo-form-title">Request a demo</h3>
+        <p>We’ll reply by email to arrange a time.</p>
+        <form id="contactForm" aria-labelledby="demo-form-title" action="https://formspree.io/f/moverwoe" method="POST">
+          <input type="hidden" name="_subject" value="Aviation software demo request" />
+          <div class="fgrid">
+            <div class="fld">
+              <label for="demo-name">Name</label>
+              <input id="demo-name" name="name" type="text" autocomplete="name" maxlength="120" required />
+            </div>
+            <div class="fld">
+              <label for="demo-organisation">Organisation</label>
+              <input id="demo-organisation" name="organisation" type="text" autocomplete="organization" maxlength="160" required />
+            </div>
+            <div class="fld">
+              <label for="demo-role">Role (optional)</label>
+              <input id="demo-role" name="role" type="text" autocomplete="organization-title" maxlength="120" />
+            </div>
+            <div class="fld">
+              <label for="demo-email">Email</label>
+              <input id="demo-email" name="_replyto" type="email" autocomplete="email" maxlength="254" required />
+            </div>
+            <div class="fld full">
+              <label for="demo-simulators">Number of simulators (optional)</label>
+              <input id="demo-simulators" name="simulators" type="number" min="0" step="1" inputmode="numeric" />
+            </div>
+            <div class="fld full">
+              <label for="demo-message">Message (optional)</label>
+              <textarea id="demo-message" name="message" rows="4" maxlength="2000"></textarea>
+            </div>
+          </div>
+          <div class="f-foot">
+            <small>Read our <a href="/privacy">privacy notice</a> for how we handle your enquiry.</small>
+            <button class="btn btn-ink" type="submit">Request a demo</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="/" aria-label="Qoreon Labs home"><img src="/assets/img/qoreon-logo-light.svg" alt="Qoreon Labs" width="175" height="52" loading="lazy" /><span class="sr-only">Qoreon Labs home</span></a>
+        <p class="about">A UK product studio building websites, dashboards, web apps, iOS apps and AI automations for growing businesses.</p>
+        <div class="foot-soc">
+          <a href="https://www.linkedin.com/company/qoreon-labs-ltd/" target="_blank" rel="noopener noreferrer" aria-label="Qoreon Labs on LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v11H4zM6 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h3.8v1.6c.6-1 1.9-1.9 3.8-1.9 3.6 0 4.4 2.3 4.4 5.4V20h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V20H10z" fill="currentColor"/></svg><span class="sr-only">Qoreon Labs on LinkedIn</span></a>
+          <a href="https://x.com/QoreonLab" target="_blank" rel="noopener noreferrer" aria-label="Qoreon Labs on X"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" fill="currentColor"/></svg><span class="sr-only">Qoreon Labs on X</span></a>
+          <a href="https://www.facebook.com/QOREONLABS" target="_blank" rel="noopener noreferrer" aria-label="Qoreon Labs on Facebook"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V6.6c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.2v2.3H8v3.3h2.5V22H14V11.8h2.8l.4-3.3z" fill="currentColor"/></svg><span class="sr-only">Qoreon Labs on Facebook</span></a>
+          <a href="https://www.fiverr.com/talha_19" target="_blank" rel="noopener noreferrer" aria-label="Qoreon Labs on Fiverr"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19V9.6C9 7.6 10 6.5 12 6.5h1.3M6.5 11.2H12M16 11.2V19" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="7.4" r="1.6" fill="currentColor"/></svg><span class="sr-only">Qoreon Labs on Fiverr</span></a>
+        </div>
+      </div>
+      <div>
+        <h3>Studio</h3>
+        <ul><li><a href="/about-us">About</a></li><li><a href="/#work">Work</a></li><li><a href="/polymonit-wallet-tracker">PolyMonit</a></li><li><a href="/blogs">Blog</a></li><li><a href="/quoteform">Get a quote</a></li><li><a href="#demo">Contact</a></li></ul>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul><li><a href="/services#web-development">Web development</a></li><li><a href="/business-dashboard-development">Dashboards</a></li><li><a href="/internal-tools-development">Internal tools</a></li><li><a href="/business-web-app-development">Business web apps</a></li><li><a href="/customer-portal-development">Customer portals</a></li><li><a href="/custom-software-development">Custom software</a></li></ul>
+      </div>
+      <div>
+        <h3>Products &amp; AI</h3>
+        <ul><li><a href="/#custom-ai">Conversational &amp; voice AI</a></li><li><a href="/mvp-development">MVP development</a></li><li><a href="/saas-development">SaaS development</a></li><li><a href="/ai-development">AI development</a></li><li><a href="/ai-automation">AI automation</a></li><li><a href="/workflow-automation">Workflow automation</a></li><li><a href="/#security">AI security (RedShield)</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="year">2026</span> Qoreon Labs Ltd</span>
+      <nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/cookies">Cookies</a></nav>
+      <p class="foot-legal">Qoreon Labs Ltd is a company registered in England and Wales, company number 17531153. Registered office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ.</p>
+    </div>
+  </div>
+  <div class="foot-word" aria-hidden="true" data-word="Qoreon Labs"></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,269 @@
+/* Aviation landing page layout. Shared tokens and components come from studio.css. */
+.aviation .hero-top {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.aviation .hero h1 {
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.aviation .hero .lede {
+  margin-top: 22px;
+  max-width: 52ch;
+}
+
+.aviation .kicker {
+  color: var(--ink-2);
+}
+
+.aviation .aviation-preview {
+  position: relative;
+  align-self: center;
+  overflow: hidden;
+}
+
+.aviation-preview img,
+.aviation-preview video {
+  position: relative;
+  width: 100%;
+  height: auto;
+  background: var(--dk);
+}
+
+.aviation-preview figcaption {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding: 15px 22px;
+  border-top: 1px solid var(--dk-3);
+  color: var(--dk-text);
+  font-size: 14px;
+}
+
+.aviation-preview figcaption strong {
+  color: var(--card);
+}
+
+.aviation .prob-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.aviation .prob h3,
+.aviation .pstep h3 {
+  font-size: 22px;
+}
+
+.aviation .prob p,
+.aviation .pstep p {
+  font-size: 16px;
+}
+
+.aviation .aviation-band {
+  background: var(--paper-2);
+}
+
+.aviation-solutions {
+  display: grid;
+  gap: 16px;
+}
+
+.aviation-solution {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  gap: 18px clamp(24px, 5vw, 72px);
+  align-items: start;
+  padding: clamp(22px, 4vw, 42px);
+  background: var(--card);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.aviation-solution h3,
+.aviation-proof h3 {
+  font: 600 clamp(24px, 3vw, 36px)/1.12 var(--f-display);
+  letter-spacing: -.035em;
+}
+
+.aviation-solution p {
+  margin-top: 12px;
+}
+
+.aviation-solution p,
+.aviation-solution li {
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+
+.aviation-solution ul {
+  display: grid;
+  gap: 9px;
+  padding-left: 1.2em;
+}
+
+.aviation-solution li::marker {
+  color: var(--ink);
+}
+
+.aviation-study {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: min(100%, 960px);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+
+.aviation-study img {
+  width: 100%;
+  height: auto;
+  background: var(--paper-2);
+}
+
+.aviation-study figcaption {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.aviation-study figcaption strong {
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.aviation .proc,
+.aviation-audiences {
+  list-style: none;
+}
+
+.aviation .pstep .top b {
+  color: var(--ink-2);
+}
+
+.aviation-audiences {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.aviation-audiences li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--card);
+  font-weight: 600;
+}
+
+.aviation-audiences li::before {
+  content: "";
+  flex: 0 0 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--lime);
+  box-shadow: 0 0 0 1px var(--ink);
+}
+
+.aviation-proof {
+  position: relative;
+  display: grid;
+  gap: 10px;
+  padding: clamp(22px, 4vw, 42px);
+  overflow: hidden;
+  color: var(--card);
+}
+
+.aviation-proof p {
+  color: var(--dk-text);
+}
+
+.aviation .faq-list summary:focus-visible {
+  outline-offset: -4px;
+}
+
+.aviation .faq-list .ans {
+  font-size: 16px;
+}
+
+.aviation #demo {
+  padding-bottom: 0;
+}
+
+.aviation .c-left .c-item small {
+  color: var(--dk-text);
+}
+
+.aviation .c-left .c-item {
+  width: fit-content;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.aviation .c-form > p,
+.aviation .f-foot small {
+  color: var(--ink-2);
+}
+
+.aviation .fld label {
+  font-size: 14px;
+}
+
+.aviation .fld input,
+.aviation .fld textarea {
+  font-size: 16px;
+}
+
+.aviation .c-form a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.aviation .stage :focus-visible,
+.aviation .foot :focus-visible {
+  outline-color: var(--lime);
+}
+
+@media (max-width: 980px) {
+  .aviation .hero-top,
+  .aviation-solution {
+    grid-template-columns: 1fr;
+  }
+
+  .aviation-preview {
+    width: min(100%, 660px);
+  }
+
+  .aviation-audiences {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .aviation .hero h1 {
+    font-size: clamp(36px, 8.7vw, 54px);
+  }
+
+  .aviation .aviation-preview {
+    border-radius: var(--r);
+  }
+
+  .aviation .prob-grid,
+  .aviation-audiences {
+    grid-template-columns: 1fr;
+  }
+
+  .aviation .c-left .c-item {
+    padding-inline: 12px;
+  }
+}
